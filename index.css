@@ -274,3 +274,101 @@ footer { background: var(--ink); padding: 36px 5%; display: flex; align-items: c
   .btn-primary, .btn-ghost { width: 100%; text-align: center; }
   .hero { padding-top: 80px; }
 }
+
+/* ===== REVISIONS: Doug Holmes copy and layout ===== */
+.hero-desc p { margin-bottom: 14px; }
+.hero-desc p:last-child { margin-bottom: 36px; }
+
+/* WHAT WE DO */
+.what-we-do { background: var(--steel); }
+.what-we-do h2 { color: var(--white); margin-bottom: 40px; }
+.wwd-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.wwd-card { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-top: 2px solid var(--amber); padding: 30px 26px; }
+.wwd-num { font-family: 'Bebas Neue', sans-serif; font-size: 2.2rem; color: var(--amber); line-height: 1; margin-bottom: 10px; }
+.wwd-title { font-family: 'Bebas Neue', sans-serif; font-size: 1.5rem; letter-spacing: 0.05em; color: var(--white); line-height: 1.1; margin-bottom: 12px; }
+.wwd-lead { color: var(--white); font-size: 0.9rem; font-weight: 500; line-height: 1.6; margin-bottom: 12px; }
+.wwd-card > p { color: rgba(255,255,255,0.6); font-size: 0.84rem; line-height: 1.75; font-weight: 300; margin-bottom: 18px; }
+.wwd-card ul, .audit-box ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.wwd-card li, .audit-box li { font-size: 0.82rem; display: flex; gap: 9px; align-items: flex-start; color: rgba(255,255,255,0.6); line-height: 1.5; }
+.wwd-card li::before, .audit-box li::before { content: '✓'; color: var(--amber); font-weight: 600; flex-shrink: 0; }
+@media (max-width: 900px) { .wwd-grid { grid-template-columns: 1fr; } }
+
+/* PROJECTS NOTE */
+.projects-note { margin-top: 28px; color: rgba(255,255,255,0.6); font-size: 0.9rem; line-height: 1.8; font-weight: 300; max-width: 640px; }
+
+/* WHY HSG */
+.about .about-grid { grid-template-columns: 1fr auto; }
+
+/* PROGRAMS */
+.pricing-grid.programs-grid { grid-template-columns: repeat(3, 1fr); }
+.programs-grid .price-card { border-top-color: var(--amber); }
+.programs-grid .price-desc { margin-bottom: 0; }
+.programs-note { margin-top: 32px; color: rgba(255,255,255,0.6); font-size: 0.92rem; line-height: 1.8; font-weight: 300; max-width: 640px; }
+@media (max-width: 900px) { .pricing-grid.programs-grid { grid-template-columns: 1fr; } }
+
+/* FREE SPECIFICATION AUDIT */
+.audit { background: var(--ink); }
+.audit h2 { color: var(--white); margin-bottom: 24px; }
+.audit-lead { color: rgba(255,255,255,0.65); font-size: 0.95rem; line-height: 1.8; font-weight: 300; max-width: 640px; margin-bottom: 14px; }
+.audit-box { margin-top: 32px; max-width: 640px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-left: 3px solid var(--amber); padding: 28px 30px; }
+.audit-box-label { font-size: 0.7rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--amber); font-weight: 500; margin-bottom: 16px; }
+.audit-note { color: rgba(255,255,255,0.7); font-size: 0.9rem; font-weight: 500; margin: 22px 0; }
+
+/* CONTACT SIGNATURE */
+.contact-sign { margin-top: 22px; color: #0d1b2a; font-size: 0.9rem; line-height: 1.9; font-weight: 300; }
+.contact-sign strong { font-weight: 500; }
+.contact-sign a { color: var(--amber); text-decoration: none; }
+.contact-sign a:hover { opacity: 0.75; }
+
+/* FOOTER TAGLINE */
+.footer-tagline { font-family: 'Bebas Neue', sans-serif; font-size: 0.95rem; letter-spacing: 0.14em; color: var(--amber); width: 100%; text-align: center; }
+@media (min-width: 641px) { .footer-tagline { order: -1; } }
+
+/* FAQ PAGE */
+.faq-hero { background: var(--steel); padding: 150px 5% 70px; }
+.faq-hero-inner { max-width: 760px; margin: 0 auto; }
+.faq-hero h1 { font-family: 'Bebas Neue', sans-serif; font-size: clamp(2.6rem, 5vw, 4.2rem); letter-spacing: 0.03em; line-height: 1; color: var(--white); text-shadow: none; margin-bottom: 18px; }
+.faq-hero .faq-sub { color: rgba(255,255,255,0.7); font-size: 1rem; font-weight: 300; line-height: 1.7; }
+.faq-meta { margin-top: 22px; font-size: 0.7rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--amber); }
+.faq-body { background: var(--fog); padding: 70px 5% 90px; }
+.faq-article { max-width: 760px; margin: 0 auto; }
+.faq-article > p { font-family: 'Lora', serif; font-size: 1.02rem; line-height: 1.85; color: #0d1b2a; margin-bottom: 18px; }
+.faq-q { font-family: 'Bebas Neue', sans-serif; font-size: 1.7rem; letter-spacing: 0.03em; line-height: 1.1; color: var(--ink); margin: 48px 0 16px; }
+.faq-article p.faq-a { font-family: 'Lora', serif; font-size: 1.02rem; line-height: 1.85; color: #0d1b2a; margin-bottom: 16px; }
+.faq-takeaways { margin-top: 48px; background: var(--steel); padding: 32px 34px; border-left: 4px solid var(--amber); }
+.faq-takeaways h2 { font-family: 'Bebas Neue', sans-serif; font-size: 1.8rem; color: var(--white); margin-bottom: 14px; }
+.faq-takeaways ul { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+.faq-takeaways li { color: rgba(255,255,255,0.7); font-size: 0.92rem; line-height: 1.7; font-weight: 300; display: flex; gap: 10px; }
+.faq-takeaways li::before { content: '◆'; color: var(--amber); font-size: 0.6rem; margin-top: 7px; flex-shrink: 0; }
+.faq-cta { margin-top: 48px; text-align: center; }
+.faq-cta p { color: #6b8399; font-size: 0.92rem; margin-bottom: 18px; font-family: 'IBM Plex Sans', sans-serif; }
+
+/* DOUG HEADSHOT (Why HSG) */
+.about-headshot { margin: 0 0 22px; max-width: 280px; }
+.about-headshot img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: center 20%; display: block; border-top: 2px solid var(--amber); }
+.about-headshot figcaption { margin-top: 12px; font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink); font-weight: 500; line-height: 1.5; }
+.about-headshot figcaption span { font-weight: 300; letter-spacing: 0.04em; text-transform: none; color: var(--mist); }
+.faq-article ol.faq-list { font-family: 'Lora', serif; font-size: 1.02rem; line-height: 1.85; color: #0d1b2a; padding-left: 1.4em; margin-bottom: 16px; }
+.faq-article ol.faq-list li { margin-bottom: 12px; }
+.faq-signoff { margin-top: 36px; font-family: 'IBM Plex Sans', sans-serif; font-size: 0.9rem; color: var(--mist); line-height: 1.7; }
+
+/* FAQ HEADER HEADSHOT */
+.faq-hero-flex { display: flex; align-items: center; justify-content: space-between; gap: 48px; max-width: 900px; }
+.faq-hero-text { flex: 1; }
+.faq-headshot { flex-shrink: 0; width: 200px; margin: 0; }
+.faq-headshot img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: center 20%; display: block; border-top: 2px solid var(--amber); }
+.faq-headshot figcaption { margin-top: 12px; font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--white); font-weight: 500; line-height: 1.5; }
+.faq-headshot figcaption span { font-weight: 300; letter-spacing: 0.04em; text-transform: none; color: rgba(255,255,255,0.6); }
+@media (max-width: 640px) {
+  .faq-hero-flex { flex-direction: column-reverse; align-items: flex-start; gap: 28px; }
+  .faq-headshot { width: 140px; }
+}
+
+/* WHY HSG: stats sit under the bio so the two columns balance */
+.about .cred-strip { flex-direction: row; flex-wrap: wrap; gap: 12px; margin-top: 28px; max-width: 580px; }
+.about .cred-tile { flex: 1 1 240px; min-width: 0; }
+
+/* FREE AUDIT: copy on the left, checklist box on the right */
+.audit-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+.audit-side .audit-box { margin-top: 0; max-width: none; }
+@media (max-width: 900px) { .audit-layout { grid-template-columns: 1fr; gap: 36px; } }
