@@ -91,12 +91,7 @@
   <div class="hero-content">
     <div style="animation: fadeUp 0.9s ease both;">
       <!-- <div class="hero-tag"><span></span> Building Product Specification Strategy</div> -->
-      <h1>
-        If You're Not<br>
-        In <span class="accent">The Spec,</span><br>
-        <span class="thin">You Can't</span><br>
-        Win The Sale.
-      </h1>
+      <h1><span class="sr-only">If You're Not In The Spec, You Can't Win The Sale.</span><span class="h1-anim" aria-hidden="true"></span></h1>
       <div class="hero-desc">
         <p>We help building-product manufacturers identify project opportunities, influence architectural specifications, and convert specifications into sales.</p>
         <p>Holmes Sales Group works with manufacturers to build market awareness, establish product specifications, and create measurable sales opportunities through the architectural design and construction process.</p>
@@ -801,7 +796,7 @@ function closeMenu() {
 </script>
 <script>
   window.addEventListener('load', function() {
-    const h1 = document.querySelector('.hero h1');
+    const h1 = document.querySelector('.hero h1 .h1-anim');
     const segments = [
       { type: 'text', content: "If You're Not" },
       { type: 'br' },
@@ -813,6 +808,7 @@ function closeMenu() {
       { type: 'text', content: 'Win The Sale.' },
     ];
     h1.style.position = 'relative';
+    h1.innerHTML = '<span>If You\'re Not<br>In <span class="accent">The Spec,</span><br><span class="thin">You Can\'t</span><br>Win The Sale.</span>';
     h1.style.minHeight = h1.offsetHeight + 'px';
     h1.innerHTML = '';
     let segIndex = 0, charIndex = 0, currentNode = null;

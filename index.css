@@ -372,3 +372,7 @@ footer { background: var(--ink); padding: 36px 5%; display: flex; align-items: c
 .audit-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
 .audit-side .audit-box { margin-top: 0; max-width: none; }
 @media (max-width: 900px) { .audit-layout { grid-template-columns: 1fr; gap: 36px; } }
+
+/* HERO HEADLINE: full text in HTML for crawlers; animation writes into .h1-anim */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+.h1-anim { display: block; }
