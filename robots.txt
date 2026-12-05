@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://holmessalesinc.com/sitemap.xml
+Sitemap: https://www.holmessalesinc.com/sitemap.xml
